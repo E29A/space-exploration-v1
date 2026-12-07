@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Starfall Surveyor — chart the Vesper Reach</title>
+<style>
+  html,body{margin:0;height:100%;background:#04060f;overflow:hidden;font-family:Georgia,serif}
+  #wrap{position:relative;width:1280px;height:800px;margin:0 auto}
+  canvas{display:block}
+  #hud{position:absolute;inset:0;pointer-events:none;color:#e8e2c8}
+  .panel{background:rgba(8,12,28,.82);border:1px solid #c9a84c;border-radius:10px;padding:10px 14px}
+  #top{position:absolute;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:flex-start}
+  #title{font-size:26px;letter-spacing:3px;color:#f2d98c}
+  #sub{font-size:13px;color:#9fb4d8}
+  #res{font-size:17px;line-height:1.5;text-align:right}
+  .bar{width:170px;height:9px;background:#1a2340;border-radius:5px;display:inline-block;vertical-align:middle;margin-left:8px}
+  .fill{height:100%;border-radius:5px}
+  #log{position:absolute;left:12px;bottom:12px;width:400px;font-size:14px;line-height:1.45}
+  #log h3{margin:0 0 6px;color:#f2d98c;letter-spacing:2px;font-size:15px}
+  #hint{position:absolute;right:12px;bottom:12px;font-size:13px;color:#9fb4d8;text-align:right}
+  #banner{position:absolute;top:300px;left:0;right:0;text-align:center;font-size:44px;color:#f2d98c;text-shadow:0 2px 18px #000}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="cv" width="1280" height="800"></canvas>
+  <div id="hud">
+    <div id="top">
+      <div class="panel"><div id="title">STARFALL SURVEYOR</div><div id="sub">Chart 6 worlds of the Vesper Reach before fuel runs dry</div></div>
+      <div class="panel" id="res"></div>
+    </div>
+    <div class="panel" id="log"><h3>DISCOVERY LOG</h3><div id="logbody"></div></div>
+    <div class="panel" id="hint">W A S D / arrows — thrust &nbsp;•&nbsp; mouse — aim<br>E — scan world &nbsp;•&nbsp; Shift — boost &nbsp;•&nbsp; R — restart</div>
+    <div id="banner"></div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
